@@ -1,0 +1,7 @@
+Flask
+langchain
+langgraph
+langgraph-checkpoint-sqlite
+langchain-openai
+pydantic
+python-dotenv
